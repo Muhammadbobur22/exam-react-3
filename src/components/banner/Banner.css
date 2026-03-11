@@ -1,0 +1,38 @@
+.banner {
+  width: 100%;
+  background: #f4f4f4;
+  padding: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  border-radius: 6px;
+}
+
+.banner_card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 25px;
+  border-right: 1px solid #ddd;
+}
+
+.banner_card:last-child {
+  border-right: none;
+}
+
+.banner_icon {
+  font-size: 28px;
+  color: #444;
+}
+
+.banner_card h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.banner_card p {
+  font-size: 12px;
+  color: gray;
+  margin: 0;
+}

@@ -1,0 +1,128 @@
+.main-header {
+  font-family: Arial, sans-serif;
+  border-bottom: 1px solid #eee;
+}
+
+.top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  gap: 20px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-title {
+  font-weight: 800;
+  font-size: 24px;
+  margin: 0;
+  background-color: white;
+  color: red;
+}
+
+.flash-sale-badge {
+  background-color: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  position: relative;
+  font-weight: bold;
+  font-size: 10px;
+}
+
+.search-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #f0f5f7;
+  padding: 8px 15px;
+  border-radius: 8px;
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  margin-left: 10px;
+}
+
+.actions-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.bottom-section {
+  display: flex;
+  gap: 10px;
+  padding: 0 5% 10px;
+  position: relative;
+}
+
+.category-pill {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 15px;
+  background: #f0f5f7;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.all-categories {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.category-wrapper {
+  position: relative;
+}
+
+.category-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 250px;
+  background: white;
+  z-index: 2;
+  margin-top: 5px;
+}
+
+.category-item {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #666;
+  font-size: 14px;
+
+}
+
+
+
+.arrow-right {
+  color: white;
+}
+
+
+

@@ -1,0 +1,30 @@
+.brands{
+  width: 100%;
+  padding: 40px 80px;
+}
+
+.brands_title{
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.brands_container{
+  display: flex;
+  gap: 55px;
+}
+
+.brand_card{
+  width: 180px;
+  height: 120px;
+  background: #f3f3f3;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand_card img{
+  width: 90px;
+  object-fit: contain;
+}
